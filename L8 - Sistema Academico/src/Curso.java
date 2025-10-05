@@ -1,0 +1,15 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class Curso {
+    private String nome;
+    private List<Fase> fases = new ArrayList<>();
+
+    public Curso(String nome) {
+        this.nome = nome;
+    }
+
+    public void adicionarFase(Fase fase) {
+        fases.add(fase);
+    }
+}
